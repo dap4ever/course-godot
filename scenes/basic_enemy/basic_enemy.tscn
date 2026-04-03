@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://besjt8tc3i4aq"]
+
+[ext_resource type="Texture2D" uid="uid://btitk0ipdpuli" path="res://scenes/basic_enemy/basic_enemy.png" id="1_fng3e"]
+[ext_resource type="Script" uid="uid://etaq7xe3cgno" path="res://scenes/basic_enemy/basic_enemy.gd" id="1_gxg7h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gxg7h"]
+radius = 12.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gxg7h"]
+radius = 6.0
+height = 14.0
+
+[node name="BasicEnemy" type="CharacterBody2D" unique_id=364450877 groups=["enemy"]]
+collision_layer = 8
+collision_mask = 9
+motion_mode = 1
+platform_floor_layers = 4294901760
+script = ExtResource("1_gxg7h")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1998929516]
+position = Vector2(0, -4)
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1361157247]
+shape = SubResource("CircleShape2D_gxg7h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=798888265]
+position = Vector2(0, -4)
+texture = ExtResource("1_fng3e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2101768480]
+position = Vector2(0, -4)
+shape = SubResource("CapsuleShape2D_gxg7h")

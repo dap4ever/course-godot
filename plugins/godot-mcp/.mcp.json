@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\dap_p\\Documents\\2d-survivors-course\\.tools\\godot-mcp\\build\\index.js"
+      ],
+      "env": {
+        "DEBUG": "false",
+        "READ_ONLY_MODE": "false",
+        "GODOT_PATH": "C:\\Users\\dap_p\\Desktop\\Godot_v4.6.1-stable_win64_console.exe"
+      }
+    }
+  }
+}

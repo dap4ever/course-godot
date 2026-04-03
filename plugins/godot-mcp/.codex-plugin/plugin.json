@@ -1,0 +1,37 @@
+{
+  "name": "godot-mcp",
+  "version": "0.1.0",
+  "description": "Local Godot MCP integration for this project.",
+  "author": {
+    "name": "Local project setup",
+    "url": "https://github.com/bradypp/godot-mcp"
+  },
+  "homepage": "https://github.com/bradypp/godot-mcp",
+  "repository": "https://github.com/bradypp/godot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "godot",
+    "mcp",
+    "game-dev",
+    "codex"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Godot MCP",
+    "shortDescription": "Use Godot tools directly from Codex in this project.",
+    "longDescription": "Adds a local Model Context Protocol server for Godot so Codex can inspect, run, and manipulate this Godot project through the engine command line.",
+    "developerName": "Local project setup",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/bradypp/godot-mcp",
+    "privacyPolicyURL": "https://github.com/bradypp/godot-mcp",
+    "termsOfServiceURL": "https://github.com/bradypp/godot-mcp",
+    "defaultPrompt": "Open this Godot project, inspect scenes, and help me edit gameplay safely.",
+    "brandColor": "#478CBF",
+    "screenshots": []
+  }
+}

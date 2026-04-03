@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dcnk3rnsd3f2m"]
+
+[ext_resource type="Script" uid="uid://bm6ok2mscyeca" path="res://scenes/player/player.gd" id="1_gfjak"]
+[ext_resource type="Texture2D" uid="uid://br8ditala4vji" path="res://scenes/player/player.png" id="1_xddmd"]
+[ext_resource type="PackedScene" uid="uid://den8j3fopv4ny" path="res://scenes/ability/sword_ability_controller/sword_ability_controller.tscn" id="2_4kuee"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wr5hl"]
+radius = 5.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1063438195 groups=["player"]]
+collision_layer = 0
+collision_mask = 0
+motion_mode = 1
+script = ExtResource("1_gfjak")
+
+[node name="AbilityManager" type="Node" parent="." unique_id=888441439]
+
+[node name="SwordAbilityController" parent="AbilityManager" unique_id=253667263 instance=ExtResource("2_4kuee")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=158800508]
+position = Vector2(0, -8)
+texture = ExtResource("1_xddmd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=501281765]
+position = Vector2(0, -5)
+shape = SubResource("CircleShape2D_wr5hl")

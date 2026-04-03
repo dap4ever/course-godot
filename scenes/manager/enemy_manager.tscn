@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://7yfsd3wi6w6e"]
+
+[ext_resource type="Script" uid="uid://cipwg0dp8jub4" path="res://scenes/manager/enemy_manager.gd" id="1_jybml"]
+[ext_resource type="PackedScene" uid="uid://besjt8tc3i4aq" path="res://scenes/basic_enemy/basic_enemy.tscn" id="2_1w3g6"]
+
+[node name="EnemyManager" type="Node" unique_id=304366214]
+script = ExtResource("1_jybml")
+basic_enemy_scene = ExtResource("2_1w3g6")
+
+[node name="Timer" type="Timer" parent="." unique_id=458489873]
+autostart = true
